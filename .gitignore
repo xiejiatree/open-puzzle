@@ -1,0 +1,47 @@
+# macOS metadata
+._*
+.DS_Store
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+# Xcode: per-user state and build output
+# (project.pbxproj must stay tracked, the app can't be opened without it)
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.ipa
+*.xcarchive
+*.dSYM
+*.dSYM.zip
+
+# Swift Package Manager
+.build/
+
+# Secrets and code signing
+.env
+.env.*
+!.env.example
+Secrets.xcconfig
+Secrets.plist
+*.p8
+*.p12
+*.pem
+*.key
+*.cer
+*.mobileprovision
+
+# Course submission documents (contain personal info)
+README.rtf
+*-portfolio.pdf
+
+# Editors, logs, temp files
+.vscode/
+.idea/
+.claude/settings.local.json
+*.swp
+*~
+*.log
